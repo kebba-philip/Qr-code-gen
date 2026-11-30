@@ -1,0 +1,23 @@
+{
+  "name": "qr-image-gen",
+  "version": "1.0.0",
+  "description": "Generating QR images with node",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kebba-philip/Qr-code-gen.git"
+  },
+  "author": "Kebba Njie",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/kebba-philip/Qr-code-gen/issues"
+  },
+  "homepage": "https://github.com/kebba-philip/Qr-code-gen#readme",
+  "dependencies": {
+    "inquirer": "^14.3.1",
+    "qr-image": "^3.2.0"
+  }
+}
