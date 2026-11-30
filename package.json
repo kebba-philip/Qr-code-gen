@@ -1,10 +1,12 @@
 {
   "name": "qr-image-gen",
   "version": "1.0.0",
-  "description": "Generating QR images with node",
+  "description": "Generate QR code PNG images from text or URLs.",
   "main": "index.js",
+  "type": "module",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "start": "node index.js",
+    "test": "node --test"
   },
   "repository": {
     "type": "git",
@@ -19,5 +21,8 @@
   "dependencies": {
     "inquirer": "^14.3.1",
     "qr-image": "^3.2.0"
+  },
+  "engines": {
+    "node": ">=20.17.0"
   }
 }
